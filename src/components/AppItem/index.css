@@ -1,0 +1,52 @@
+/* Write your CSS here */
+.app-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  list-style-type: none;
+  background-color: #ffffff;
+  border-radius: 13px;
+  padding-top: 20px;
+  margin-left: 6px;
+  margin-right: 6px;
+  margin-bottom: 12px;
+  width: 50%;
+  max-width: 130px;
+}
+
+
+@media screen and (min-width: 768px) {
+  .app-item {
+    max-width: 200px; 
+    padding-top: 25px; 
+    margin-left: 10px; 
+    margin-right: 10px; 
+    margin-bottom: 20px;
+
+  }
+}
+@media screen and (min-width: 768px) {
+  .app-image {
+    width: 102px; 
+    height: 102px;
+  }
+}
+
+
+.app-image {
+  width: 70px;
+  height: 70px;
+}
+
+.app-name {
+  color: #1e293b;
+  font-family: 'Bree Serif';
+  font-size: 20px;
+}
+
+@media screen and (min-width: 768px)  {
+  .app-name {
+    font-family: 'Bree Serif';
+    font-size: 25px;
+  }
+}
